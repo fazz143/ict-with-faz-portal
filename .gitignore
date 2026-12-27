@@ -1,0 +1,13 @@
+# Real database settings (copy config.sample.php to config.php)
+config.php
+
+# Database exports and backups
+*.sql.gz
+backup*.sql
+export*.sql
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

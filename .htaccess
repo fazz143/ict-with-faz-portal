@@ -1,0 +1,12 @@
+Options -Indexes
+
+<FilesMatch "\.(sql|md)$">
+  Require all denied
+</FilesMatch>
+
+# Once SSL is working on your domain, uncomment these lines to send every
+# visitor to https (change the domain to your own):
+# RewriteEngine On
+# RewriteCond %{HTTPS} off [OR]
+# RewriteCond %{HTTP_HOST} !^ictwithfaz\.com\.lk$ [NC]
+# RewriteRule ^ https://ictwithfaz.com.lk%{REQUEST_URI} [L,R=301]
